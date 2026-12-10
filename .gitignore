@@ -21,6 +21,7 @@ derived
 html
 *.csv
 *.xlsx
+*.geojson
 published/index.html
 
 # other
